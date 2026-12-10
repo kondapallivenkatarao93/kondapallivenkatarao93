@@ -22,8 +22,8 @@ I build real-time 3D experiences in Unity and C#, from architecture to release, 
 ### 🎮 AI-built game prototypes (in progress)
 | Game | Genre | Status |
 |------|-------|--------|
-| Stack Tower Rush | Hyper-casual | 🛠️ In development |
-| Sort It! Liquid Puzzle | Puzzle | 📋 Planned |
+| [Stack Tower Rush](https://github.com/kondapallivenkatarao93/stack-tower-rush) | Hyper-casual | ✅ [Play in browser](https://kondapallivenkatarao93.github.io/stack-tower-rush/) |
+| [Sort It! Liquid Puzzle](https://github.com/kondapallivenkatarao93/sort-it-liquid-puzzle) | Puzzle | 🛠️ In development |
 | Drift Delivery | 3D arcade | 📋 Planned |
 
 Each repo includes a playable WebGL build and an **AI Dev Log**: what I built, what the AI built, and how long it took.

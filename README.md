@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Venkata Rao Kondapalli 👋
 
-<!--
-**kondapallivenkatarao93/kondapallivenkatarao93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lead Unity / XR Developer** · 9+ years · Hyderabad, India
+Multiplayer VR (Meta Quest, Photon) · Mobile & WebGL · AI-assisted game development
 
-Here are some ideas to get you started:
+I build real-time 3D experiences in Unity and C#, from architecture to release, and I lead a small development team at imaginX.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 What I work with
+- **Engines & languages:** Unity, C#, Python, JavaScript / Node.js
+- **XR:** Meta Quest, XR Interaction Toolkit, MRTK, OpenXR
+- **Multiplayer:** Photon (up to 10 concurrent users at 75–85 fps on Quest)
+- **Platforms:** Android, iOS, WebGL, PC VR
+- **AI in development:** Codex, Copilot, Gemini; OpenAI API integrations
+
+### 🚀 Highlights
+- WebGL & mobile 360° experience used by **60,000+ users in 15+ countries** with zero crashes
+- Reusable multiplayer simulation framework powering **8–10 University of Houston VR simulations**
+- **6–8 Meta Quest apps** shipped to clients through Meta release channels
+- AR indoor navigation using Matterport scans and on-device object detection
+- OpenAI-based voice tutor service (Python) that plugs into Unity apps
+
+### 🎮 AI-built game prototypes (in progress)
+| Game | Genre | Status |
+|------|-------|--------|
+| Stack Tower Rush | Hyper-casual | 🛠️ In development |
+| Sort It! Liquid Puzzle | Puzzle | 📋 Planned |
+| Drift Delivery | 3D arcade | 📋 Planned |
+
+Each repo includes a playable WebGL build and an **AI Dev Log**: what I built, what the AI built, and how long it took.
+
+### 📫 Contact
+- 🎬 Showreel: https://www.youtube.com/watch?v=7GNfRNjVZsM
+- 🌐 Portfolio: https://venkataraokondapalli.site/
+- 💼 LinkedIn: https://www.linkedin.com/in/venkata-rao-kondapalli-xr/
+- ✉️ kondapallivenkatarao93@gmail.com
+
+*Open to Senior / Lead Unity, XR and AI game-builder roles: remote or relocation.*

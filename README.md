@@ -19,12 +19,13 @@ I build real-time 3D experiences in Unity and C#, from architecture to release, 
 - AR indoor navigation using Matterport scans and on-device object detection
 - OpenAI-based voice tutor service (Python) that plugs into Unity apps
 
-### 🎮 AI-built game prototypes (in progress)
+### 🎮 AI-built games & XR projects (in progress)
 | Game | Genre | Status |
 |------|-------|--------|
 | [Stack Tower Rush](https://github.com/kondapallivenkatarao93/stack-tower-rush) | Hyper-casual | ✅ [Play in browser](https://kondapallivenkatarao93.github.io/stack-tower-rush/) |
 | [Sort It! Liquid Puzzle](https://github.com/kondapallivenkatarao93/sort-it-liquid-puzzle) | Puzzle | ✅ [Play in browser](https://kondapallivenkatarao93.github.io/sort-it-liquid-puzzle/) |
 | [Drift Delivery](https://github.com/kondapallivenkatarao93/drift-delivery) | 3D racing · 2-player online (Photon) | 🛠️ In development |
+| [HomeSpace VR](https://github.com/kondapallivenkatarao93/homespace-vr) | Multiplayer VR home walkthrough (Quest, Supabase) | 🛠️ In development |
 
 Each repo includes a playable WebGL build and an **AI Dev Log**: what I built, what the AI built, and how long it took.
 
